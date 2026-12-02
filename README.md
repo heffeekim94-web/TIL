@@ -93,6 +93,7 @@
 - [2026.11.27](classes/4th-month/Day80/README.md)
 - [2026.11.28](Daily-I-learned/2026/2026.11.28/README.md)
 - [2026.11.30](classes/4th-month/Day81/README.md)
+- [2026.12.01](classes/5th-month/Day82/README.md)
 
 </details>
 
@@ -228,6 +229,13 @@
 - [Day79 (2026.11.26) - ReAct와 Tool Use · 팔 joint1 재조립 · MoveIt2 실물 · 자연어 에이전트](classes/4th-month/Day79/README.md)
 - [Day80 (2026.11.27) - 프로젝트 3 (AUTOBOT) 시작 · 와이파이 카메라 브리지 · RM-X52 메시](classes/4th-month/Day80/README.md)
 - [Day81 (2026.11.30) - 분리수거 판단 정책 실습 (전략 A · B) · Isaac 분리수거 연습 시뮬 · 닌자 터틀 경기장 배치](classes/4th-month/Day81/README.md)
+
+</details>
+
+<details>
+<summary> December </summary>
+
+- [Day82 (2026.12.01) - 분리수거 판단 정책 v1 · 가상 환경 한 회차 test run · 회차 분석 · SLAM + Nav2 정리](classes/5th-month/Day82/README.md)
 
 </details>
 
