@@ -94,6 +94,7 @@
 - [2026.11.28](Daily-I-learned/2026/2026.11.28/README.md)
 - [2026.11.30](classes/4th-month/Day81/README.md)
 - [2026.12.01](classes/5th-month/Day82/README.md)
+- [2026.12.02](classes/5th-month/Day83/README.md)
 
 </details>
 
@@ -236,6 +237,7 @@
 <summary> December </summary>
 
 - [Day82 (2026.12.01) - 분리수거 판단 정책 v1 · 가상 환경 한 회차 test run · 회차 분석 · SLAM + Nav2 정리](classes/5th-month/Day82/README.md)
+- [Day83 (2026.12.02) - 실제 규격 경기장 · 순간이동 없는 시뮬 한 회차 · 발제 수정판 비교 · 워크플로우 v5](classes/5th-month/Day83/README.md)
 
 </details>
 
