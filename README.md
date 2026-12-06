@@ -96,6 +96,8 @@
 - [2026.12.01](classes/5th-month/Day82/README.md)
 - [2026.12.02](classes/5th-month/Day83/README.md)
 - [2026.12.03](classes/5th-month/Day84/README.md)
+- [2026.12.04](classes/5th-month/Day85/README.md)
+- [2026.12.05](Daily-I-learned/2026/2026.12.05/README.md)
 
 </details>
 
@@ -240,6 +242,7 @@
 - [Day82 (2026.12.01) - 분리수거 판단 정책 v1 · 가상 환경 한 회차 test run · 회차 분석 · SLAM + Nav2 정리](classes/5th-month/Day82/README.md)
 - [Day83 (2026.12.02) - 실제 규격 경기장 · 순간이동 없는 시뮬 한 회차 · 발제 수정판 비교 · 워크플로우 v5](classes/5th-month/Day83/README.md)
 - [Day84 (2026.12.03) - 역할 변경 (주행) · Nav2 설정 · 순찰 · RPP/MPPI 비교 · 도면 지도 · 실물 통신 문제 추적](classes/5th-month/Day84/README.md)
+- [Day85 (2026.12.04) - 파이에서 Nav2 · 와이파이 문제 4가지 정리 · RPP 끊김 분석 · PC Nav2 묶음 launch · 파이 새로 세팅](classes/5th-month/Day85/README.md)
 
 </details>
 
