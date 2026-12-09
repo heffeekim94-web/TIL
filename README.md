@@ -98,6 +98,8 @@
 - [2026.12.03](classes/5th-month/Day84/README.md)
 - [2026.12.04](classes/5th-month/Day85/README.md)
 - [2026.12.05](Daily-I-learned/2026/2026.12.05/README.md)
+- [2026.12.07](classes/5th-month/Day86/README.md)
+- [2026.12.08](classes/5th-month/Day87/README.md)
 
 </details>
 
@@ -243,6 +245,8 @@
 - [Day83 (2026.12.02) - 실제 규격 경기장 · 순간이동 없는 시뮬 한 회차 · 발제 수정판 비교 · 워크플로우 v5](classes/5th-month/Day83/README.md)
 - [Day84 (2026.12.03) - 역할 변경 (주행) · Nav2 설정 · 순찰 · RPP/MPPI 비교 · 도면 지도 · 실물 통신 문제 추적](classes/5th-month/Day84/README.md)
 - [Day85 (2026.12.04) - 파이에서 Nav2 · 와이파이 문제 4가지 정리 · RPP 끊김 분석 · PC Nav2 묶음 launch · 파이 새로 세팅](classes/5th-month/Day85/README.md)
+- [Day86 (2026.12.07) - 파이 와이파이 직접 고침 · VLM 준비 단계 통과 · 캔 평가 세트 채점 · 종이팩 teleop 시범](classes/5th-month/Day86/README.md)
+- [Day87 (2026.12.08) - 와이파이 · OpenCR 펌웨어 복구 · VLM 평가 세트 observe 촬영 · 학습 없는 VLM 채점](classes/5th-month/Day87/README.md)
 
 </details>
 
