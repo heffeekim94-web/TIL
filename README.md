@@ -100,6 +100,10 @@
 - [2026.12.05](Daily-I-learned/2026/2026.12.05/README.md)
 - [2026.12.07](classes/5th-month/Day86/README.md)
 - [2026.12.08](classes/5th-month/Day87/README.md)
+- [2026.12.09](classes/5th-month/Day88/README.md)
+- [2026.12.10](classes/5th-month/Day89/README.md)
+- [2026.12.11](classes/5th-month/Day90/README.md)
+- [2026.12.17](classes/5th-month/Day94/README.md)
 
 </details>
 
@@ -247,6 +251,10 @@
 - [Day85 (2026.12.04) - 파이에서 Nav2 · 와이파이 문제 4가지 정리 · RPP 끊김 분석 · PC Nav2 묶음 launch · 파이 새로 세팅](classes/5th-month/Day85/README.md)
 - [Day86 (2026.12.07) - 파이 와이파이 직접 고침 · VLM 준비 단계 통과 · 캔 평가 세트 채점 · 종이팩 teleop 시범](classes/5th-month/Day86/README.md)
 - [Day87 (2026.12.08) - 와이파이 · OpenCR 펌웨어 복구 · VLM 평가 세트 observe 촬영 · 학습 없는 VLM 채점](classes/5th-month/Day87/README.md)
+- [Day88 (2026.12.09) - 정주행 (fake:=ai) bag 분석 · 빈 바닥 촬영 · VLM LoRA v2 학습 · vlm_worker --adapter](classes/5th-month/Day88/README.md)
+- [Day89 (2026.12.10) - 실물 정책 수정 (물건 피하기 · costmap) · VLA v4 실물 캔 집기 · Isaac 시뮬로 FSM 고치기](classes/5th-month/Day89/README.md)
+- [Day90 (2026.12.11) - FSM 직진 주행 · AprilTag DOCK · Isaac 3/3 · 실물 2/3 · 포기 없는 재시도 · develop 합치기](classes/5th-month/Day90/README.md)
+- [Day94 (2026.12.17) - 19강 Open-RMF 다중 로봇 · 4팀 도메인 · pa06 bringup · Gazebo 교차 · 자동 배정 · 20강 비용 함수](classes/5th-month/Day94/README.md)
 
 </details>
 
