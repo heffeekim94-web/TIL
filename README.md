@@ -103,7 +103,16 @@
 - [2026.12.09](classes/5th-month/Day88/README.md)
 - [2026.12.10](classes/5th-month/Day89/README.md)
 - [2026.12.11](classes/5th-month/Day90/README.md)
+- [2026.12.14](classes/5th-month/Day91/README.md)
+- [2026.12.16](classes/5th-month/Day93/README.md)
 - [2026.12.17](classes/5th-month/Day94/README.md)
+- [2026.12.18](classes/5th-month/Day95/README.md)
+- [2026.12.21](classes/5th-month/Day96/README.md)
+- [2026.12.22](classes/5th-month/Day97/README.md)
+- [2026.12.22 (VFP)](personal_project/VFP/Day01/README.md)
+- [2026.12.23](classes/5th-month/Day98/README.md)
+- [2026.12.24](classes/5th-month/Day99/README.md)
+- [2026.12.28](classes/5th-month/Day100/README.md)
 
 </details>
 
@@ -254,7 +263,15 @@
 - [Day88 (2026.12.09) - 정주행 (fake:=ai) bag 분석 · 빈 바닥 촬영 · VLM LoRA v2 학습 · vlm_worker --adapter](classes/5th-month/Day88/README.md)
 - [Day89 (2026.12.10) - 실물 정책 수정 (물건 피하기 · costmap) · VLA v4 실물 캔 집기 · Isaac 시뮬로 FSM 고치기](classes/5th-month/Day89/README.md)
 - [Day90 (2026.12.11) - FSM 직진 주행 · AprilTag DOCK · Isaac 3/3 · 실물 2/3 · 포기 없는 재시도 · develop 합치기](classes/5th-month/Day90/README.md)
+- [Day91 (2026.12.14) - Isaac 캔 놓침 원인 (팔 방향) · 보자마자 집기 · sim 속도 · 캔 축 방향 문제](classes/5th-month/Day91/README.md)
+- [Day93 (2026.12.16) - 프로젝트 3 자가 점검 (VLM · VLA · 위치 추정기 · Nav2 · FSM · ROS 2)](classes/5th-month/Day93/README.md)
 - [Day94 (2026.12.17) - 19강 Open-RMF 다중 로봇 · 4팀 도메인 · pa06 bringup · Gazebo 교차 · 자동 배정 · 20강 비용 함수](classes/5th-month/Day94/README.md)
+- [Day95 (2026.12.18) - 20강 경기장 Gazebo 4 대 · 자동 배정 · 교착 상태 · WAIT/GAP · 비용 함수 · Isaac 4 대 뼈대](classes/5th-month/Day95/README.md)
+- [Day96 (2026.12.21) - 20강 복습 (원자적 소유권 · λ · 경매) · 21강 인계 시간 · lab.py 21 · Gazebo keep 회차](classes/5th-month/Day96/README.md)
+- [Day97 (2026.12.22) - 21강 keep vs student 비교 · 22강 V2V 준비 · pa06 조종 패키지 · pa06_cartographer · kTLS](classes/5th-month/Day97/README.md)
+- [Day98 (2026.12.23) - Cartographer 설정 비교 · Gazebo · 실제 경기장 SLAM · teleop 고치기 · pa06_nav2 자율주행 · 9 개 조합표](classes/5th-month/Day98/README.md)
+- [Day99 (2026.12.24) - Nav2 9 개 조합 기본 비교 (가제보 · 아이작) · Dijkstra + DWB 튜닝 계획 · dwb-try 기준 시험 · 컴퓨터 정리](classes/5th-month/Day99/README.md)
+- [Day100 (2026.12.28) - pa06 컨트롤러 RPP → MPPI · 실물 주행 · odom 없음 (AMCL 보류) · 위치 오차 1.5 m](classes/5th-month/Day100/README.md)
 
 </details>
 
@@ -269,6 +286,18 @@
 </details>
 </details>
 </details>
+
+### Personal Project
+
+<details>
+<summary> VFP (누운 요구조자 인식 AI) </summary>
+
+- [프로젝트 소개 · 계획](personal_project/VFP/README.md)
+- [Day01 (2026.12.22) - 목표 정하기 (소방로봇 제안요청서) · 6 주 계획 · Isaac 합성 생성기 v0 · 공개 데이터셋 조사 · E-FPDS 재현 (누운 사람 재현율 62 ~ 79 %)](personal_project/VFP/Day01/README.md)
+
+</details>
+
+<br>
 
 ### Studies
 
