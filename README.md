@@ -113,6 +113,7 @@
 - [2026.12.23](classes/5th-month/Day98/README.md)
 - [2026.12.24](classes/5th-month/Day99/README.md)
 - [2026.12.28](classes/5th-month/Day100/README.md)
+- [2026.12.29](classes/5th-month/Day101/README.md)
 
 </details>
 
@@ -272,6 +273,7 @@
 - [Day98 (2026.12.23) - Cartographer 설정 비교 · Gazebo · 실제 경기장 SLAM · teleop 고치기 · pa06_nav2 자율주행 · 9 개 조합표](classes/5th-month/Day98/README.md)
 - [Day99 (2026.12.24) - Nav2 9 개 조합 기본 비교 (가제보 · 아이작) · Dijkstra + DWB 튜닝 계획 · dwb-try 기준 시험 · 컴퓨터 정리](classes/5th-month/Day99/README.md)
 - [Day100 (2026.12.28) - pa06 컨트롤러 RPP → MPPI · 실물 주행 · odom 없음 (AMCL 보류) · 위치 오차 1.5 m](classes/5th-month/Day100/README.md)
+- [Day101 (2026.12.29) - 23강 미니과제 준비 · 경기장 지도 0.05 · 저장된 지도 + AMCL + MPPI 주행 · 경로 유지 규칙](classes/5th-month/Day101/README.md)
 
 </details>
 
