@@ -114,6 +114,7 @@
 - [2026.12.24](classes/5th-month/Day99/README.md)
 - [2026.12.28](classes/5th-month/Day100/README.md)
 - [2026.12.29](classes/5th-month/Day101/README.md)
+- [2026.12.30](classes/5th-month/Day102/README.md)
 
 </details>
 
@@ -274,6 +275,7 @@
 - [Day99 (2026.12.24) - Nav2 9 개 조합 기본 비교 (가제보 · 아이작) · Dijkstra + DWB 튜닝 계획 · dwb-try 기준 시험 · 컴퓨터 정리](classes/5th-month/Day99/README.md)
 - [Day100 (2026.12.28) - pa06 컨트롤러 RPP → MPPI · 실물 주행 · odom 없음 (AMCL 보류) · 위치 오차 1.5 m](classes/5th-month/Day100/README.md)
 - [Day101 (2026.12.29) - 23강 미니과제 준비 · 경기장 지도 0.05 · 저장된 지도 + AMCL + MPPI 주행 · 경로 유지 규칙](classes/5th-month/Day101/README.md)
+- [Day102 (2026.12.30) - 편대 주행 미니과제 시작 (turtlebot3_fleet) · 이탈 · 복귀 시나리오 · pa06 차체 세팅 · Nav2 설치](classes/5th-month/Day102/README.md)
 
 </details>
 
